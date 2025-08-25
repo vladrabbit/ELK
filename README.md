@@ -198,7 +198,7 @@ networks:
     driver: bridge
 
 ```
-
+</details>
 - ваши yml-конфигурации для стека (если вы не использовали директорию help)
 
 filebeat.yml
